@@ -5,7 +5,7 @@
 Novae is a desktop for Hyprland, built as a fork of [Caelestia](https://github.com/caelestia-dots) with the features we
 wanted on top of it.
 
-https://github.com/user-attachments/assets/83bc3015-1b8b-4b44-988c-f8a59c1dafeb
+https://github.com/user-attachments/assets/a543c908-1c9d-4865-ad33-d37f58b649b1
 
 **[▶ Watch the full showcase](https://cykler.dev/projects/caelestia)**
 
